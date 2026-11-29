@@ -97,7 +97,7 @@ Technical Arsenal
       <a href="https://openai.com/codex">
         <img src="https://img.shields.io/badge/CHATGPT%20CODEX-F5A623?style=flat-square&logo=openai&logoColor=black" alt="Codex">
       </a>
-## Analytics & Milestones
+Analytics & Milestones
 
 <div align="center">
 
@@ -116,7 +116,7 @@ Technical Arsenal
 
 </div>
 
-## Connect
+Connect
 
 <div align="center">
 
@@ -136,7 +136,7 @@ Technical Arsenal
 > **Learning through exploration. Building through experimentation. Growing through every line of code, every design, and every problem solved.**
 
 </div>)
-🚀 Popular Repositories
+Popular Repositories
 
 | | |
 |---|---|
