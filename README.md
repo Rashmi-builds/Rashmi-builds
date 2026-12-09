@@ -77,12 +77,7 @@ Technical Arsenal
       <sub>Anthropic — Terminal Agent</sub><br/><br/>
       <img src="https://img.shields.io/badge/Claude-ff7a1a?style=for-the-badge&logo=anthropic&logoColor=white" />
     </td>
-    <td align="center" valign="top" width="25%">
-      <img src="https://github.com/openai.png?size=112" width="40" height="40" /><br/><br/>
-      <b>03 · ChatGPT Codex</b><br/>
-      <sub>OpenAI — Cloud AI Agent</sub><br/><br/>
-      <img src="https://img.shields.io/badge/ChatGPT%20Codex-ff7a1a?style=for-the-badge&logo=openai&logoColor=white" />
-    </td>
+   
     <td align="center" valign="top" width="25%">
       <img src="https://cdn.simpleicons.org/windowsterminal/ffffff" width="56" height="56" /><br/><br/>
       <b>04 · OpenCode</b><br/>
@@ -92,7 +87,7 @@ Technical Arsenal
   </tr>
 </table>
 
-<p align="center">· · <b>●</b> · ·</p>
+
       <sub>OpenAI — Cloud AI Agent</sub><br><br>
       <a href="https://openai.com/codex">
         <img src="https://img.shields.io/badge/CHATGPT%20CODEX-F5A623?style=flat-square&logo=openai&logoColor=black" alt="Codex">
