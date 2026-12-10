@@ -110,7 +110,7 @@ Analytics & Milestones
 
 </div>
 
-**Connect
+Connect
 
 <div align="center">
 
